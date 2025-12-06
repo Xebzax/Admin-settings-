@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin — Settings | mngti apple ke</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Poppins:wght@600&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --primary:#0B5FFF;
+      --accent:#10B981;
+      --muted:#6B7280;
+      --dark:#111827;
+      --bg:#ffffff;
+      --border:#e5e7eb;
+    }
+    * { box-sizing:border-box; }
+    body {
+      margin:0;
+      font-family:Inter;
+      background:var(--bg);
+      color:var(--dark);
+    }
+
+    header {
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      padding:18px 28px;
+      border-bottom:1px solid var(--border);
+      background:#fff;
+    }
+    .brand {
+      display:flex;
+      align-items:center;
+      gap:12px;
+    }
+    .brand .icon {
+      width:36px;
+      height:48px;
+      background:var(--dark);
+      border-radius:8px;
+    }
+    .brand .title {
+      font-family:Poppins;
+      font-weight:600;
+      font-size:20px;
+    }
+    .brand .title .blue { color:var(--primary); }
+    .brand .title .gray { color:var(--muted); font-size:14px; margin-left:6px; }
+
+    nav {
+      display:flex;
+      gap:20px;
+      font-size:15px;
+    }
+
+    main {
+      padding:32px 28px;
+      max-width:900px;
+      margin:auto;
+    }
+
+    h2 {
+      font-family:Poppins;
+      font-size:26px;
+      margin-bottom:24px;
+    }
+
+    .section {
+      background:#fff;
+      border:1px solid var(--border);
+      border-radius:14px;
+      padding:22px;
+      margin-bottom:28px;
+    }
+
+    .section h3 {
+      margin:0 0 18px;
+      font-size:18px;
+      font-weight:600;
+      font-family:Poppins;
+    }
+
+    label {
+      display:block;
+      margin-bottom:6px;
+      font-weight:600;
+      font-size:14px;
+    }
+
+    input, select {
+      width:100%;
+      padding:14px;
+      border:1px solid var(--border);
+      border-radius:10px;
+      font-size:15px;
+      margin-bottom:16px;
+    }
+
+    .btn {
+      padding:14px 20px;
+      background:var(--primary);
+      color:#fff;
+      border-radius:10px;
+      font-weight:600;
+      text-decoration:none;
+      display:inline-block;
+      margin-top:8px;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="brand">
+    <div class="icon"></div>
+    <div class="title">
+      mngti <span class="blue">apple</span> <span class="gray">ke</span>
+    </div>
+  </div>
+
+  <nav>
+    <a href="#">Dashboard</a>
+    <a href="#">Orders</a>
+    <a href="#">Products</a>
+    <a href="#">Customers</a>
+    <a href="#">Analytics</a>
+    <a href="#">Settings</a>
+  </nav>
+</header>
+
+<main>
+  <h2>Settings</h2>
+
+  <div class="section">
+    <h3>Store Information</h3>
+    <label>Store Name</label>
+    <input type="text" value="mngti apple ke">
+
+    <label>Support Email</label>
+    <input type="email" value="support@mngtiappleke.com">
+
+    <label>WhatsApp Number</label>
+    <input type="text" value="0799300556">
+
+    <a href="#" class="btn">Save Changes</a>
+  </div>
+
+  <div class="section">
+    <h3>Payments</h3>
+    <label>Primary Payment Method</label>
+    <select>
+      <option selected>M-PESA STK Push</option>
+      <option>M-PESA Paybill</option>
+    </select>
+
+    <a href="#" class="btn">Update Payment Settings</a>
+  </div>
+
+  <div class="section">
+    <h3>Security</h3>
+    <label>Admin Username</label>
+    <input type="text" value="mungothi">
+
+    <label>Change Password</label>
+    <input type="password" placeholder="Enter new password">
+
+    <a href="#" class="btn">Save Security Settings</a>
+  </div>
+
+</main>
+
+</body>
+</html>
